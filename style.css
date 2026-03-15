@@ -1,0 +1,58 @@
+@media screen and (max-width:640px) {
+    header {
+        flex-direction: column !important;
+        padding: 10px;
+        gap: 20px;
+    }
+
+    .left-div {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .left-img img {
+        width: 120px;
+        height: 120px;
+      
+    }
+
+    .left-text {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .left-text h2 {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* .left-container {
+        grid-template-columns: repeat(1, 1fr);
+    } */
+
+    .service-container {
+        grid-template-columns: repeat(1, 1fr);
+        place-items: center;
+        /* border: 3px solid aqua; */
+        /* background-color: aqua; */
+
+    }
+
+    
+    .left-container {
+        place-items: center;
+        grid-template-columns: repeat(1,500px);
+        grid-column: span 1 / span 1 !important;
+        /* width: 100%; */
+        /* border: 3px solid yellow; */
+    }
+
+    .right-container {
+        grid-column: span 1 / span 1 !important; 
+        width: 100%;
+        /* background-color: pink;  */
+    }
+    .card1{
+        width: 100%;
+    }
+}
